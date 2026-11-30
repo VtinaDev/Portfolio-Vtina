@@ -49,6 +49,45 @@
   -moz-osx-font-smoothing: grayscale;
 }
 
+/* Reflejo móvil compartido por las tarjetas interactivas. */
+#app :is(.qa-work__item, .evidence-card, .skills-grid article, .home-skill-group, .process-flow li) {
+  position: relative;
+  isolation: isolate;
+  transform-style: preserve-3d;
+}
+#app :is(.qa-work__item, .evidence-card, .skills-grid article, .home-skill-group, .process-flow li)::after {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  border-radius: inherit;
+  background: radial-gradient(circle at var(--glass-x, 50%) var(--glass-y, 40%), rgba(255, 255, 255, .34), transparent 35%);
+  content: '';
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .3s ease;
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  #app :is(.qa-work__item, .evidence-card, .skills-grid article, .home-skill-group, .process-flow li):hover::after { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #app :is(.qa-work__item, .evidence-card, .skills-grid article, .home-skill-group, .process-flow li)::after { transition: none; }
+}
+
+/* Profundidad compartida sin alterar el flujo ni la legibilidad del contenido. */
+#app :is(.about-qa__facts li, .quality-areas__list article) {
+  position: relative;
+  transform-style: preserve-3d;
+  transform-origin: center;
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  #app :is(.about-qa__facts li, .quality-areas__list article, .evidence-card, .skills-grid article, .home-skill-group) {
+    transition: box-shadow .35s ease, border-color .35s ease;
+  }
+  #app :is(.about-qa__facts li, .quality-areas__list article, .evidence-card, .skills-grid article, .home-skill-group):hover {
+    box-shadow: inset 0 1px rgba(255,255,255,.75), 0 1.1rem 2rem rgba(90,21,33,.18), 0 .25rem .5rem rgba(90,21,33,.1);
+  }
+}
+
 * {
   margin: 0;
   padding: 0;

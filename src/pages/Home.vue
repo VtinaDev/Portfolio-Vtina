@@ -5,12 +5,15 @@
         <section class="hero-intro-card">
           <div class="home-hero__portrait-stage">
             <div ref="heroCard" class="hero-home-copy" @pointermove="tiltHeroCard" @pointerleave="resetHeroCard">
-              <p class="hero-home__eyebrow">Creative Frontend Developer</p>
-              <h1 id="home-title" class="hero-home-intro"><span class="hero-home-greeting">Hola, soy</span><strong>Vtina Dev</strong></h1>
-              <p class="hero-home-summary">Creo interfaces modernas, responsivas y centradas en las personas. Ahora incorporo <strong>IA y APIs</strong> para construir productos más útiles y dinámicos.</p>
-              <div class="hero-home-actions">
-                <GlassButton to="/portfolio" variant="primary">Ver proyectos</GlassButton>
-                <GlassButton :to="{ path: '/', hash: '#contact' }" variant="secondary">Contacto</GlassButton>
+              <p class="hero-home__eyebrow">Junior QA Tester · Barcelona</p>
+              <h1 id="home-title" class="hero-home-intro"><span class="hero-home-greeting">Hola, soy</span><strong>Tina</strong></h1>
+              <p class="hero-home-summary"><strong>Junior QA Tester | Calidad web, JavaScript y accesibilidad.</strong> Reviso flujos, detecto incidencias y contribuyo a experiencias web más claras y fiables.</p>
+              <p class="hero-home-summary">Barcelona · Híbrido / remoto · Abierta a oportunidades Junior QA</p>
+              <div class="hero-home-actions" aria-label="Contacto y redes">
+                <a href="mailto:valentina3691@hotmail.com" aria-label="Escribir a Valentina por correo electrónico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.25 5.25A2.25 2.25 0 0 1 4.5 3h15a2.25 2.25 0 0 1 2.25 2.25v13.5A2.25 2.25 0 0 1 19.5 21h-15a2.25 2.25 0 0 1-2.25-2.25V5.25Zm2.25-.75a.75.75 0 0 0-.75.75v.39l8.25 5.5 8.25-5.5v-.39a.75.75 0 0 0-.75-.75h-15Zm15.75 2.94-7.83 5.22a.75.75 0 0 1-.84 0L3.75 7.44v11.31c0 .414.336.75.75.75h15a.75.75 0 0 0 .75-.75V7.44Z"/></svg></a>
+                <a href="https://wa.me/34639752175" target="_blank" rel="noopener noreferrer" aria-label="Escribir a Valentina por WhatsApp Business"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.9 11.9 0 0 0 12.05 0C5.48 0 .13 5.35.13 11.92c0 2.1.55 4.15 1.6 5.96L0 24l6.3-1.65a11.9 11.9 0 0 0 5.74 1.46h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.4ZM12.05 21.8a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.38a9.87 9.87 0 1 1 8.37 4.64Zm5.41-7.4c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.89-.79-1.48-1.77-1.65-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.08 4.5.71.31 1.26.5 1.7.64.72.23 1.38.2 1.9.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg></a>
+                <a href="https://www.linkedin.com/in/vtinadev" target="_blank" rel="noopener noreferrer" aria-label="Visitar el perfil de LinkedIn de Tina"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V8.98h3.42v1.57h.05c.48-.9 1.64-1.85 3.38-1.85 3.62 0 4.29 2.38 4.29 5.48v6.27ZM5.32 7.41a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14ZM7.1 20.45H3.54V8.98H7.1v11.47ZM22.23 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.8 24 1.77 24h20.46c.98 0 1.77-.77 1.77-1.72V1.72C24 .77 23.2 0 22.23 0Z"/></svg></a>
+                <a href="https://github.com/VtinaDev" target="_blank" rel="noopener noreferrer" aria-label="Visitar el perfil de GitHub de Tina"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.24c-3.34.73-4.04-1.42-4.04-1.42-.55-1.38-1.33-1.75-1.33-1.75-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.22 1.84 1.22 1.07 1.82 2.81 1.3 3.49 1 .11-.77.42-1.3.76-1.6-2.67-.3-5.47-1.32-5.47-5.94 0-1.31.47-2.38 1.23-3.22-.12-.3-.53-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29 0 4.29 2.38 4.29 5.48v6.27c0 .32.22.7.83.58A12 12 0 0 0 12 .3Z"/></svg></a>
               </div>
             </div>
           </div>
@@ -18,53 +21,42 @@
       </div>
     </section>
 
-    <section id="about" ref="projectsSection" class="home-about-story" aria-labelledby="about-story-title">
-      <div class="home-about-story__intro">
-        <div>
-          <h2 id="about-story-title">Diseño y desarrollo para experiencias con sentido.</h2>
-          <p class="home-about__lead">Uno comunicación visual, UX/UI y desarrollo frontend para transformar ideas en experiencias claras, útiles y memorables.</p>
+    <section id="sobre-mi" class="about-qa" aria-labelledby="about-qa-title">
+      <div class="about-qa__inner">
+        <div class="about-qa__intro">
+          <div class="about-qa__portrait"><img :src="aboutPortrait" alt="Retrato ilustrado de una mujer"></div>
+          <p class="about-qa__label">Sobre mí</p>
+          <h2 id="about-qa-title">Calidad web con mirada de producto.</h2>
+          <p>Soy Tina, desarrolladora frontend orientada a QA Web. Combino mi experiencia creando Juego &amp; Leo con una mirada centrada en las personas, la comunicación y el detalle.</p>
         </div>
-      </div>
-      <div ref="coverflow" class="project-coverflow" role="region" aria-roledescription="carrusel" aria-label="Proyectos seleccionados" tabindex="0" @keydown="handleCoverflowKeydown" @mouseenter="pauseCoverflowAutoplay" @mouseleave="resumeCoverflowAutoplay" @focusin="pauseCoverflowAutoplay" @focusout="resumeCoverflowAutoplay" @pointerdown="pauseCoverflowAutoplay" @pointerup="resumeCoverflowAutoplay" @pointercancel="resumeCoverflowAutoplay">
-        <div ref="projectsTrack" class="project-coverflow__stage">
-          <div class="project-slider">
-            <a
-              v-for="(project, index) in projectSlides"
-              :key="project.title"
-              class="project-slider__slide"
-              :class="[{ 'project-slider__slide--mascot': project.mascot, 'project-slider__slide--active': index === activeProject }]"
-              :href="project.href"
-              :target="project.external ? '_blank' : undefined"
-              :rel="project.external ? 'noopener noreferrer' : undefined"
-              :aria-current="index === activeProject ? 'true' : undefined"
-              @click="activateProject($event, index)"
-            >
-              <img v-if="project.image" :src="project.image" :alt="project.alt">
-              <HeroMascot v-if="project.mascot" class="project-slider__mascot" :show-technologies="false" />
-              <img v-if="project.logo" class="project-slider__logo" :src="project.logo" alt="">
-              <span class="project-slider__overlay">
-                <strong>{{ project.title }}</strong>
-                <span class="project-slider__description">{{ project.description }}</span>
-                <small>Ver proyecto <span aria-hidden="true">→</span></small>
-              </span>
-            </a>
-          </div>
-        </div>
-        <p class="sr-only" aria-live="polite">Proyecto activo: {{ projectSlides[activeProject]?.title }}</p>
+        <ul v-tilt-cards class="about-qa__facts">
+          <li><span class="about-qa__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 10-5 10 5-10 5L2 9Z"/><path d="M6 11v5c3.5 2.6 8.5 2.6 12 0v-5M22 9v6"/></svg></span><div><strong>Formación frontend</strong><span>Front-End Web Developer en la UOC; fundamentos de Python y formación en Java y JavaScript en IT Academy.</span></div></li>
+          <li><span class="about-qa__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 9h18M8 14l2 2 5-5"/></svg></span><div><strong>Práctica en producto</strong><span>Desarrollo y reviso Juego &amp; Leo: flujos, respuestas, audio, progreso, UX y responsive.</span></div></li>
+          <li><span class="about-qa__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.2"/><path d="M5.5 19c.4-3.4 2.8-5.5 6.5-5.5s6.1 2.1 6.5 5.5M18 4.5a3 3 0 0 1 0 5.8M20 14a5.8 5.8 0 0 1 2 4"/></svg></span><div><strong>Perspectiva complementaria</strong><span>Seis años en atención al cliente y ventas en Inditex, con coordinación de equipo; comunicación digital y contenidos en Clínica Escoda.</span></div></li>
+          <li><span class="about-qa__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M18.4 5.6l-2.8 2.8M8.4 15.6l-2.8 2.8"/><circle cx="12" cy="12" r="3.5"/></svg></span><div><strong>Idiomas</strong><span>Español y catalán nativos; inglés B2.</span></div></li>
+        </ul>
       </div>
     </section>
 
-    <section id="tools" class="home-skills" aria-labelledby="skills-title">
+    <QualityServices />
+
+    <section id="about" ref="projectsSection" class="home-about-story" aria-labelledby="projects-title">
+      <div class="project-sections">
+        <Portfolio embedded />
+      </div>
+    </section>
+
+    <section id="tools" v-tilt-cards class="home-skills" aria-labelledby="skills-title">
       <div class="home-section-heading">
-        <h2 id="skills-title">Mis herramientas</h2>
-        <p>Para dar vida a buenas ideas.</p>
+        <h2 id="skills-title">Habilidades de QA Web</h2>
+        <p>Calidad manual hoy; automatización con JavaScript y Playwright, en progreso.</p>
       </div>
       <div ref="skillsTrack" class="home-skills__track" role="region" aria-label="Carrusel de herramientas" tabindex="0" @scroll="updateActiveSkill">
           <article v-for="(group, index) in skillGroups" :key="group.title" class="home-skill-group" :class="{ 'home-skill-group--active': index === activeSkill }">
           <div class="home-skill-group__number" aria-hidden="true">0{{ index + 1 }}</div>
           <h3>{{ group.title }}</h3>
           <p class="home-skill-group__description">{{ group.description }}</p>
-          <ul aria-label="Herramientas"><li v-for="skill in group.skills" :key="skill.name"><img v-if="skill.icon" :src="skill.icon" alt="" aria-hidden="true"><b v-else aria-hidden="true">{{ skill.mark || skill.name.slice(0, 2) }}</b><span>{{ skill.name }}</span></li></ul>
+          <ul aria-label="Herramientas"><li v-for="skill in group.skills" :key="skill.name" :aria-label="skill.name" :title="skill.name"><span class="skill-icon" aria-hidden="true"><img v-if="skill.icon" :src="skill.icon" :class="{ 'skill-icon__light': skill.name === 'GitHub' }" alt=""><b v-else>{{ skill.mark || skill.name.slice(0, 2) }}</b></span></li></ul>
         </article>
       </div>
       <p class="home-skills__hint"><span aria-hidden="true">↔</span> Desliza para explorar</p>
@@ -78,14 +70,11 @@
 <script>
 import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
-import { Draggable } from 'gsap/Draggable'
 import LayoutBase from '../components/LayoutBase.vue'
-import GlassButton from '../components/GlassButton.vue'
-import HeroMascot from '../components/HeroMascot.vue'
 import Contact from './Contact.vue'
-import juegoLeoCover from '../assets/juego-leo/bacground_home_mobile copia.webp'
-import juegoLeoLogo from '../assets/juego-leo/logo.webp'
-import behanceCascroty from '../assets/cascroty/publi1.webp'
+import Portfolio from './Portfolio.vue'
+import QualityServices from '../components/QualityServices.vue'
+import aboutPortrait from '../assets/fondo-marco-sobre-mi.jpeg'
 import vueIcon from '../assets/icons/vuejs.svg'
 import javascriptIcon from '../assets/icons/javascript.svg'
 import openaiIcon from '../assets/icons/openai.svg'
@@ -99,7 +88,6 @@ import githubIcon from '../assets/icons/github.svg'
 import vscodeIcon from '../assets/icons/vscode.svg'
 import illustratorIcon from '../assets/icons/illustrator.svg'
 import supabaseIcon from '../assets/icons/supabase.svg'
-import pythonIcon from '../assets/icons/python.svg'
 import procreateIcon from '../assets/icons/procreate.png'
 import canvaIcon from '../assets/icons/canva.svg'
 import mascotBody from '../assets/mascot/Cuerpo.webp'
@@ -109,9 +97,10 @@ import mascotRightArm from '../assets/mascot/Derecho.webp'
 
 export default {
   name: 'Home',
-  components: { LayoutBase, GlassButton, HeroMascot, Contact },
+  components: { LayoutBase, Contact, Portfolio, QualityServices },
   data() {
     return {
+      aboutPortrait,
       procreateIcon,
       vueIcon,
       cssIcon,
@@ -121,36 +110,19 @@ export default {
       mascotRightArm,
       heroAnimation: null,
       activeSkill: null,
-      activeProject: 0,
-      coverflowPosition: 0,
-      coverflowDraggable: null,
-      coverflowProxy: null,
-      coverflowDrag: null,
-      coverflowDidDrag: false,
-      coverflowReduced: false,
-      coverflowAutoTimer: null,
-      behanceCascroty,
-      projectSlides: [
-        { title: 'Juego & Leo', description: 'Una app educativa que convierte la lectura y el juego en una experiencia digital cercana.', image: juegoLeoCover, logo: juegoLeoLogo, alt: 'Portada del proyecto Juego y Leo', href: '/portfolio#project-details', external: false },
-        { title: 'Cascroty', description: 'Una identidad y experiencia de marca para celebrar la comida marroquí real.', image: behanceCascroty, alt: 'Portada del proyecto Cascroty', href: '/projects/cascroty', external: false },
-        { title: 'VTina', description: 'Mi mascota animada, una pequeña compañera para crear, aprender y construir.', mascot: true, href: '/projects/vtina', external: false }
-      ],
       skillGroups: [
-        { title: 'Core Frontend', description: 'Interfaces rápidas, claras y adaptadas a cada pantalla.', skills: [{ name: 'HTML5', icon: htmlIcon }, { name: 'CSS3', icon: cssIcon }, { name: 'JavaScript', icon: javascriptIcon }, { name: 'Vue.js', icon: vueIcon }, { name: 'Vite', icon: viteIcon }] },
-        { title: 'Producto e integraciones', description: 'Experiencias conectadas con datos, IA y servicios reales.', skills: [{ name: 'Supabase', icon: supabaseIcon }, { name: 'REST APIs', mark: 'API' }, { name: 'OpenAI', icon: openaiIcon }, { name: 'ElevenLabs', icon: elevenlabsIcon }, { name: 'Python', icon: pythonIcon }] },
-        { title: 'Diseño y flujo de trabajo', description: 'Del sistema visual a un código mantenible y colaborativo.', skills: [{ name: 'Figma', icon: figmaIcon }, { name: 'Git', icon: gitIcon }, { name: 'GitHub', icon: githubIcon }, { name: 'VS Code', icon: vscodeIcon }] },
-        { title: 'Herramientas creativas', description: 'Recursos visuales que refuerzan la historia de cada producto.', skills: [{ name: 'Procreate', icon: procreateIcon }, { name: 'Adobe Illustrator', icon: illustratorIcon }, { name: 'Canva', icon: canvaIcon }] }
+        { title: 'QA Manual', description: 'Diseño de casos de prueba, pruebas funcionales y exploratorias, regresión, reporte de bugs y priorización.', skills: [{ name: 'Casos de prueba', mark: 'CT' }, { name: 'Pruebas funcionales', mark: 'PF' }, { name: 'Regresión', mark: 'RG' }, { name: 'Reporte de bugs', mark: 'BUG' }] },
+        { title: 'Calidad web', description: 'Revisión de responsive, UX, accesibilidad cognitiva, Lighthouse y Chrome DevTools.', skills: [{ name: 'Responsive', mark: 'R' }, { name: 'UX', mark: 'UX' }, { name: 'Accesibilidad', mark: 'A11Y' }, { name: 'Lighthouse', mark: 'LH' }, { name: 'Chrome DevTools', mark: 'CD' }] },
+        { title: 'Automatización en progreso', description: 'Aprendizaje orientado a automatizar flujos críticos de calidad web.', skills: [{ name: 'JavaScript', icon: javascriptIcon }, { name: 'Playwright', mark: 'PW' }, { name: 'GitHub Actions', icon: githubIcon }] },
+        { title: 'Desarrollo que aporta al QA', description: 'Vue y JavaScript para crear interfaces; Supabase para datos y autenticación. React y Python: conocimientos iniciales.', skills: [{ name: 'HTML5', icon: htmlIcon }, { name: 'CSS3', icon: cssIcon }, { name: 'Vue 3', icon: vueIcon }, { name: 'Vite', icon: viteIcon }, { name: 'GitHub', icon: githubIcon }, { name: 'Supabase', icon: supabaseIcon }, { name: 'Vercel', mark: 'V' }, { name: 'React (nivel inicial)', mark: 'R' }, { name: 'Python (fundamentos)', mark: 'Py' }, { name: 'Codex', icon: openaiIcon }] }
       ]
     }
   },
   mounted() {
-    gsap.registerPlugin(ScrollTrigger, Draggable)
+    gsap.registerPlugin(ScrollTrigger)
     requestAnimationFrame(() => {
       this.activeSkill = 0
     })
-    this.setupCoverflow()
-    window.addEventListener('resize', this.handleCoverflowResize, { passive: true })
-    document.addEventListener('visibilitychange', this.handleCoverflowVisibility)
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
     this.heroAnimation = gsap.context(() => {
       const heroItems = [
@@ -159,30 +131,17 @@ export default {
         '.hero-home-intro strong',
         '.hero-home-summary',
         '.hero-home__specialism',
-        '.hero-home-actions .glass-button'
+        '.hero-home-actions a'
       ]
       gsap.timeline({ defaults: { ease: 'power3.out' } })
         .from('.hero-home-copy', { autoAlpha: 0, y: 72, rotateY: -18, rotateZ: -7, scale: .9, transformPerspective: 1100, duration: 1.05, ease: 'back.out(1.15)' })
         .from(heroItems, { autoAlpha: 0, y: 22, stagger: .1, duration: .56 }, '-=.5')
         .set(heroItems, { clearProps: 'transform,opacity,visibility' })
         .set('.hero-home-copy', { clearProps: 'transform,opacity,visibility' })
-      gsap.from(['.home-about-story__intro', '.project-coverflow'], {
-        y: 72,
-        autoAlpha: 0,
-        stagger: .14,
-        duration: .82,
-        ease: 'power3.out',
-        scrollTrigger: { trigger: this.$refs.projectsSection, start: 'top 82%', once: true }
-      })
     }, this.$refs.homeHero)
   },
   beforeUnmount() {
     this.heroAnimation?.revert()
-    this.coverflowDraggable?.kill()
-    this.coverflowProxy?.remove()
-    this.pauseCoverflowAutoplay()
-    window.removeEventListener('resize', this.handleCoverflowResize)
-    document.removeEventListener('visibilitychange', this.handleCoverflowVisibility)
   },
   methods: {
     scrollTools(direction) {
@@ -219,153 +178,6 @@ export default {
     resetHeroCard(event) {
       if (event.pointerType === 'touch' || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
       gsap.to(event.currentTarget, { rotateX: 0, rotateY: 0, y: 0, scale: 1, duration: .65, ease: 'elastic.out(.7, .55)', overwrite: 'auto' })
-    },
-    setupCoverflow() {
-      const stage = this.$refs.projectsTrack
-      if (!stage) return
-      this.coverflowReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-      if (this.coverflowReduced) return
-      this.renderCoverflow(false)
-      const proxy = document.createElement('div')
-      proxy.className = 'project-coverflow__drag-proxy'
-      stage.appendChild(proxy)
-      this.coverflowProxy = proxy
-      const vm = this
-      const [draggable] = Draggable.create(proxy, {
-        type: 'x',
-        trigger: stage,
-        dragClickables: true,
-        allowNativeTouchScrolling: true,
-        zIndexBoost: false,
-        onPress() {
-          vm.coverflowDidDrag = false
-          vm.coverflowDrag = { startX: this.x, startPosition: vm.coverflowPosition, lastX: this.x, lastTime: performance.now(), velocity: 0 }
-        },
-        onDrag() {
-          const drag = vm.coverflowDrag
-          if (!drag) return
-          const now = performance.now()
-          const delta = this.x - drag.startX
-          if (Math.abs(delta) > 4) vm.coverflowDidDrag = true
-          const elapsed = Math.max(now - drag.lastTime, 1)
-          drag.velocity = (this.x - drag.lastX) / elapsed
-          drag.lastX = this.x
-          drag.lastTime = now
-          vm.coverflowPosition = drag.startPosition - delta / vm.coverflowStep()
-          vm.renderCoverflow(false)
-        },
-        onRelease() {
-          const drag = vm.coverflowDrag
-          const momentum = drag ? -(drag.velocity * 220) / vm.coverflowStep() : 0
-          vm.coverflowDrag = null
-          vm.snapCoverflow(Math.round(vm.coverflowPosition + momentum))
-          window.setTimeout(() => { vm.coverflowDidDrag = false }, 0)
-        }
-      })
-      this.coverflowDraggable = draggable
-      this.resumeCoverflowAutoplay()
-    },
-    coverflowStep() {
-      return Math.max(190, Math.min(this.$refs.projectsTrack?.clientWidth * .42 || 300, 360))
-    },
-    normalizedProject(index) {
-      const total = this.projectSlides.length
-      return ((index % total) + total) % total
-    },
-    coverflowRelative(index, position = this.coverflowPosition) {
-      const total = this.projectSlides.length
-      let distance = index - position
-      while (distance > total / 2) distance -= total
-      while (distance < -total / 2) distance += total
-      return distance
-    },
-    renderCoverflow(animate = false) {
-      if (this.coverflowReduced) return
-      const slides = this.$refs.projectsTrack?.querySelectorAll('.project-slider__slide')
-      if (!slides?.length) return
-      this.activeProject = this.normalizedProject(Math.round(this.coverflowPosition))
-      const step = this.coverflowStep()
-      slides.forEach((slide, index) => {
-        const distance = this.coverflowRelative(index)
-        const depth = Math.min(Math.abs(distance), 1.5)
-        const values = {
-          xPercent: -50,
-          yPercent: -50,
-          x: distance * step,
-          z: -depth * 180,
-          rotationY: -distance * 38,
-          scale: 1 - depth * .18,
-          autoAlpha: 1 - depth * .34,
-          filter: `blur(${Math.min(depth * 1.35, 2)}px)`,
-          zIndex: Math.round(100 - depth * 20),
-          force3D: true,
-          transformPerspective: 1200,
-          overwrite: 'auto'
-        }
-        if (animate) gsap.to(slide, { ...values, duration: .46, ease: 'power3.out' })
-        else gsap.set(slide, values)
-      })
-    },
-    snapCoverflow(targetPosition) {
-      gsap.killTweensOf(this)
-      gsap.to(this, {
-        coverflowPosition: targetPosition,
-        duration: .62,
-        ease: 'power3.out',
-        onUpdate: () => this.renderCoverflow(false),
-        onComplete: () => this.renderCoverflow(false)
-      })
-    },
-    goToProject(index) {
-      const targetIndex = this.normalizedProject(index)
-      if (this.coverflowReduced) {
-        this.activeProject = targetIndex
-        this.$refs.projectsTrack?.querySelectorAll('.project-slider__slide')[targetIndex]?.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' })
-        return
-      }
-      const current = Math.round(this.coverflowPosition)
-      let distance = targetIndex - this.normalizedProject(current)
-      const total = this.projectSlides.length
-      if (distance > total / 2) distance -= total
-      if (distance < -total / 2) distance += total
-      this.snapCoverflow(current + distance)
-    },
-    nextProject() { this.goToProject(this.activeProject + 1) },
-    previousProject() { this.goToProject(this.activeProject - 1) },
-    pauseCoverflowAutoplay() {
-      if (this.coverflowAutoTimer) window.clearTimeout(this.coverflowAutoTimer)
-      this.coverflowAutoTimer = null
-    },
-    resumeCoverflowAutoplay(event) {
-      if (event?.relatedTarget && event.currentTarget?.contains(event.relatedTarget)) return
-      this.pauseCoverflowAutoplay()
-      if (this.coverflowReduced || document.hidden || !this.$refs.projectsTrack) return
-      this.coverflowAutoTimer = window.setTimeout(() => {
-        this.nextProject()
-        this.resumeCoverflowAutoplay()
-      }, 4600)
-    },
-    handleCoverflowVisibility() {
-      if (document.hidden) this.pauseCoverflowAutoplay()
-      else this.resumeCoverflowAutoplay()
-    },
-    activateProject(event, index) {
-      if (this.coverflowDidDrag) {
-        event.preventDefault()
-        return
-      }
-      if (index === this.activeProject && !this.coverflowDrag) return
-      event.preventDefault()
-      this.goToProject(index)
-    },
-    handleCoverflowKeydown(event) {
-      if (event.key === 'ArrowLeft') { event.preventDefault(); this.previousProject() }
-      if (event.key === 'ArrowRight') { event.preventDefault(); this.nextProject() }
-      if (event.key === 'Home') { event.preventDefault(); this.goToProject(0) }
-      if (event.key === 'End') { event.preventDefault(); this.goToProject(this.projectSlides.length - 1) }
-    },
-    handleCoverflowResize() {
-      if (!this.coverflowReduced) this.renderCoverflow(false)
     }
   }
 }
@@ -667,7 +479,7 @@ export default {
 .home-skill-group h3 { max-width: 8ch; margin: 0; color: #5a1521; font-size: clamp(1.4rem, 2.2vw, 2rem); letter-spacing: -.065em; line-height: .95; }
 .home-skill-group__description { min-height: 3.4em; margin: 1rem 0 0; color: rgba(0, 0, 0, .7); font-size: .82rem; line-height: 1.45; }
 .home-skill-group ul { display: flex; flex-wrap: wrap; gap: .45rem; margin: 1.15rem 0 0; padding: 0; list-style: none; }
-.home-skill-group li { display: inline-flex; align-items: center; gap: .5rem; border: 1px solid rgba(90, 21, 33, .16); border-radius: 999px; padding: .5rem .78rem; background: rgba(255,255,255,.32); box-shadow: inset 0 1px 0 rgba(255,255,255,.32); color: #5a1521; font-size: .82rem; font-weight: 650; }
+.home-skill-group li { display: inline-flex; align-items: center; color: #5a1521; }
 .home-skill-group li img, .home-skill-group li b { display: grid; width: 1.15rem; height: 1.15rem; flex: 0 0 1.15rem; place-items: center; object-fit: contain; }
 .home-skill-group li b { color: rgba(0,0,0,.8); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .54rem; letter-spacing: -.04em; }
 .home-skills__hint { position: relative; z-index: 1; max-width: 75rem; margin: .1rem auto 0; color: rgba(0,0,0,.55); font-size: .69rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
@@ -888,6 +700,11 @@ export default {
 .hero-home-intro strong { display: block; color: var(--brand-cream); }
 .hero-home__specialism { margin: 1rem 0 0; color: rgba(255,255,255,.8); font-size: .72rem; font-weight: 800; letter-spacing: .09em; text-transform: uppercase; }
 .hero-home-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.55rem; }
+.hero-home-actions a { display: inline-flex; width: 2.8rem; height: 2.8rem; align-items: center; justify-content: center; border: 1px solid rgba(255,255,255,.55); border-radius: 50%; background: linear-gradient(145deg, rgba(255,255,255,.36), rgba(255,255,255,.1)); box-shadow: inset 0 1px 0 rgba(255,255,255,.64), 0 .55rem 1.3rem rgba(47,3,30,.16); color: #fff; backdrop-filter: blur(.7rem); -webkit-backdrop-filter: blur(.7rem); transition: transform .25s ease, box-shadow .25s ease, background .25s ease; }
+.hero-home-actions svg { width: 1.1rem; height: 1.1rem; fill: currentColor; }
+.hero-home-actions a:hover, .hero-home-actions a:focus-visible { border-color: var(--brand-orange); background: linear-gradient(145deg, rgba(230,71,21,.64), rgba(230,71,21,.18)); box-shadow: inset 0 1px 0 rgba(255,231,207,.82), 0 0 .8rem rgba(230,71,21,.78), 0 .8rem 1.5rem rgba(230,71,21,.32); color: #fff; transform: translateY(-.2rem); }
+.hero-home-actions a:focus-visible { outline: 2px solid #fff; outline-offset: .2rem; }
+@media (prefers-reduced-motion: reduce) { .hero-home-actions a { transition: none; } .hero-home-actions a:hover, .hero-home-actions a:focus-visible { transform: none; } }
 :global(#app .hero-home-actions .glass-button) { border-color: rgba(255,255,255,.7); border-radius: 999px; padding: .95rem 1.3rem; background: rgba(255,255,255,.15); color: #fff; -webkit-text-fill-color: #fff; }
 :global(#app .hero-home-actions .glass-button--primary) { background: rgba(91, 14, 54, .42); }
 :global(#app .hero-home-actions .glass-button--primary:hover) { border-color: var(--brand-orange); background: linear-gradient(110deg, rgba(230,71,21,.94), rgba(179,6,30,.88) 56%, rgba(213,47,37,.84)); box-shadow: inset 0 1px 0 rgba(255,232,213,.82), 0 0 .9rem rgba(230,71,21,.78), 0 .9rem 1.65rem rgba(230,71,21,.36); color: #fff; -webkit-text-fill-color: #fff; transform: translateY(-.2rem); }
@@ -1024,4 +841,61 @@ export default {
   .project-coverflow .project-slider { display: flex; gap: 1rem; height: auto; padding: .4rem .1rem 1.1rem; }
   .project-coverflow .project-slider__slide, .project-coverflow .project-slider__slide:nth-child(n) { position: relative; top: auto; left: auto; width: min(80vw, 25rem); max-width: none; flex: 0 0 min(80vw, 25rem); opacity: 1 !important; filter: none !important; scroll-snap-align: center; transform: none !important; }
 }
+
+/* Dos proyectos visibles, sin carrusel ni rotación. */
+.project-coverflow { width: min(100%, 62rem); padding: 1rem 0 1.85rem; perspective: none; }
+.project-coverflow__stage { height: auto; overflow: visible; cursor: auto; }
+.project-coverflow__stage:active { cursor: auto; }
+.project-coverflow .project-slider { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1rem, 2vw, 1.5rem); height: auto; padding: 0; overflow: visible; }
+.project-coverflow .project-slider__slide, .project-coverflow .project-slider__slide:nth-child(n) { position: relative; top: auto; left: auto; width: 100%; max-width: none; aspect-ratio: 4 / 5; margin: 0; transform: none; will-change: auto; }
+.project-coverflow .project-slider__slide:hover { transform: none; }
+.project-slider__mascot { animation: none; transform: translateX(-50%); }
+.project-coverflow .project-slider__slide:hover .project-slider__logo { transform: translateX(-50%); }
+@media (max-width: 600px) {
+  .project-coverflow { width: min(100%, 28rem); }
+  .project-coverflow .project-slider { grid-template-columns: minmax(0, 1fr); }
+}
+
+.project-sections { width: min(100%, 75rem); margin: 0 auto; text-align: left; }
+.about-qa { padding: clamp(4rem, 8vw, 7rem) clamp(1.25rem, 5vw, 3rem); background: #fff; color: var(--brand-ink); text-align: left; }
+.about-qa__inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(2rem, 7vw, 7rem); width: min(100%, 75rem); margin: auto; }
+.about-qa__portrait { width: clamp(9rem, 15vw, 12rem); aspect-ratio: 1; overflow: hidden; margin-bottom: 1.5rem; border: 2px solid rgba(255,255,255,.85); border-radius: 50%; box-shadow: 0 .4rem 1.2rem rgba(90,21,33,.16); }
+.about-qa__portrait img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center top; background: #080606; }
+.about-qa__label { margin: 0 0 1rem; color: var(--brand-magenta); font-size: .85rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+.about-qa__intro h2 { max-width: 16ch; margin: 0; font-size: clamp(2.4rem, 4.5vw, 4.5rem); line-height: 1.02; }
+.about-qa__intro > p:last-child { max-width: 36rem; margin: 1.5rem 0 0; color: #625863; font-size: 1.08rem; line-height: 1.65; }
+.about-qa__facts { margin: 0; padding: 0; list-style: none; }
+.about-qa__facts li { display: grid; gap: .35rem; padding: 1rem 0; border-top: 1px solid rgba(90,21,33,.25); }
+.about-qa__facts li:last-child { border-bottom: 1px solid rgba(90,21,33,.25); }
+.about-qa__facts strong { font-size: 1.05rem; }
+.about-qa__facts span { color: #625863; line-height: 1.55; }
+@media (max-width: 720px) { .about-qa__inner { grid-template-columns: 1fr; } }
+.home-hero__portrait-stage { width: min(100%, 75rem); margin: auto; justify-content: center; gap: clamp(2.5rem, 7vw, 6rem); }
+.hero-home-copy { width: min(calc(100% - 2rem), 30rem); flex: 0 1 30rem; }
+.tech-strip { padding: 0 clamp(1.25rem, 5vw, 3rem); border: 0; background: #fff; text-align: left; }
+.tech-strip__inner { width: min(100%, 75rem); margin: auto; }
+.tech-strip__heading { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }.tech-strip__heading p { margin: 0; color: var(--brand-magenta); font-size: .8rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+.tech-strip__viewport:focus-visible { outline: 3px solid var(--brand-magenta); outline-offset: 3px; }
+.tech-strip__viewport { overflow: hidden; margin-top: 0; background: transparent; -webkit-mask-image: linear-gradient(to right, transparent, #000 clamp(2rem, 6vw, 5rem), #000 calc(100% - clamp(2rem, 6vw, 5rem)), transparent); mask-image: linear-gradient(to right, transparent, #000 clamp(2rem, 6vw, 5rem), #000 calc(100% - clamp(2rem, 6vw, 5rem)), transparent); }.tech-strip__track { display: flex; width: max-content; animation: tech-scroll 36s linear infinite; }
+.tech-strip__slider { display: flex; gap: 1.1rem; margin: 0; padding: 2.25rem 1.1rem 2.75rem 0; list-style: none; }.tech-strip__slider li { display: flex; flex: 0 0 auto; align-items: center; }
+@keyframes tech-scroll { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .tech-strip__track { animation: none; }.tech-strip__viewport { overflow-x: auto; -webkit-mask-image: none; mask-image: none; }.tech-strip__slider[aria-hidden="true"] { display: none; } }
+.tech-strip__icon { position: relative; isolation: isolate; display: grid; width: 4.5rem; height: 4.5rem; flex: 0 0 4.5rem; place-items: center; border: 1px solid rgba(154,0,75,.2); border-radius: 20px; background: linear-gradient(145deg, rgba(255,255,255,.72), rgba(255,245,250,.3)); box-shadow: inset 0 1px 0 rgba(255,255,255,.8), 0 .45rem 1.2rem rgba(90,21,33,.1); backdrop-filter: blur(18px) saturate(115%); -webkit-backdrop-filter: blur(18px) saturate(115%); transition: transform .35s ease, box-shadow .35s ease, border-color .35s ease; }.tech-strip__icon::before { position: absolute; z-index: 2; inset: -2px; border-radius: inherit; padding: 2px; background: linear-gradient(105deg, rgba(255,255,255,.18), #ff9acd 24%, #ff8d52 46%, #7cfff0 67%, #8cb8ff 82%, rgba(255,255,255,.22)); background-size: 260% 100%; content: ''; opacity: 0; pointer-events: none; -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask-composite: exclude; transition: opacity .25s ease; }.tech-strip__icon::after { position: absolute; z-index: 0; inset: 0; border-radius: inherit; background: radial-gradient(circle at 50% 35%, rgba(255,255,255,.5), transparent 55%); content: ''; pointer-events: none; }.tech-strip__icon img { position: relative; z-index: 1; width: 2.45rem; height: 2.45rem; object-fit: contain; }
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) { .tech-strip__slider li:hover .tech-strip__icon { border-color: rgba(245,247,255,.85); box-shadow: inset 0 1px 0 rgba(255,255,255,.8), 0 .7rem 1.5rem rgba(90,21,33,.16), 0 0 1rem rgba(255,47,163,.16), 0 0 1.2rem rgba(73,255,231,.12); transform: translateY(-.2rem) scale(1.04); }.tech-strip__slider li:hover .tech-strip__icon::before { opacity: 1; animation: hero-card-border-shimmer 2.1s linear infinite; } }
+@media (prefers-reduced-motion: reduce) { .tech-strip__icon { transition: none; } }
+.home-skill-group li .skill-icon { display: grid; width: 2.3rem; height: 2.3rem; flex: 0 0 2.3rem; place-items: center; border: 1px solid rgba(255, 224, 213, .72); border-radius: 30%; background: linear-gradient(145deg, #451329, #160b16); box-shadow: inset 0 2px 4px rgba(255,255,255,.18), inset 0 -2px 4px rgba(230,71,21,.25), 0 0 .35rem rgba(230,71,21,.18), 0 .15rem .45rem rgba(154,0,75,.16); transition: transform .45s ease, box-shadow .45s ease; }
+.home-skill-group li .skill-icon img, .home-skill-group li .skill-icon b { width: 1.2rem; height: 1.2rem; color: #fff; }
+.home-skill-group li .skill-icon img.skill-icon__light { filter: invert(1); }
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference) { .home-skill-group li:hover .skill-icon { transform: translateY(-.18rem) rotate(-6deg) scale(1.08); box-shadow: inset 0 2px 4px rgba(255,255,255,.24), inset 0 -2px 4px rgba(230,71,21,.34), 0 0 .5rem rgba(230,71,21,.28), 0 .2rem .65rem rgba(154,0,75,.24); } }
+@media (prefers-reduced-motion:reduce) { .home-skill-group li .skill-icon { transition: none; } }
+.about-qa__facts { display: grid; gap: .65rem; }.about-qa__facts li, .about-qa__facts li:last-child { padding: 1rem 1.15rem; border: 1px solid rgba(154,0,75,.18); border-radius: 1rem; background: linear-gradient(145deg, rgba(255,255,255,.82), rgba(255,233,227,.45)); box-shadow: inset 0 1px rgba(255,255,255,.95), 0 .5rem 1.4rem rgba(90,21,33,.08); }
+.about-qa__facts li { grid-template-columns: 2.8rem minmax(0, 1fr); align-items: start; gap: 1rem; }.about-qa__facts li > div { display: grid; gap: .35rem; }.about-qa__facts .about-qa__icon { display: grid; width: 2.8rem; height: 2.8rem; place-items: center; color: rgba(154,0,75,.78); transition: filter .3s ease, transform .3s ease; filter: drop-shadow(0 1px 0 rgba(255,255,255,.95)) drop-shadow(0 0 .45rem rgba(255,190,216,.65)) drop-shadow(0 .2rem .3rem rgba(90,21,33,.15)); }.about-qa__icon svg { width: 2rem; height: 2rem; }
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) { .about-qa__facts li:hover .about-qa__icon { filter: drop-shadow(0 1px 0 #fff) drop-shadow(0 0 .7rem rgba(255,167,205,.8)) drop-shadow(0 .25rem .35rem rgba(90,21,33,.18)); transform: translateY(-.25rem) scale(1.06); } }
+@media (prefers-reduced-motion: reduce) { .about-qa__facts .about-qa__icon { transition: none; } }
+/* Sombras suaves en las superficies principales. */
+.home-skill-group, .about-qa__facts li, .about-qa__facts li:last-child { box-shadow: inset 0 1px rgba(255,255,255,.7), 0 .45rem 1.2rem rgba(90,21,33,.08); }
+.hero-home-copy { box-shadow: inset 0 1px rgba(255,255,255,.48), 0 .7rem 2rem rgba(6,7,10,.14); }
+@media (hover: hover) and (pointer: fine) { .home-skill-group:hover { box-shadow: inset 0 1px rgba(255,255,255,.8), 0 .7rem 1.5rem rgba(154,0,75,.13); }.hero-home-copy:hover { box-shadow: inset 0 1px rgba(255,255,255,.7), 0 1rem 2.4rem rgba(6,7,10,.2), 0 0 1rem rgba(255,47,163,.12); } }
+@media (max-width: 800px) { .home-hero--immersive { min-height: 0; }.hero-stage { position: relative; inset: auto; width: min(100% - 2rem, 34rem); display: block; padding: 8rem 0 3rem !important; }.hero-intro-card { display: block; min-height: 0; padding: 0; }.home-hero__portrait-stage { width: 100%; min-height: 0; flex-direction: column; align-items: center; justify-content: center; gap: 2rem; padding-top: 0; }.hero-home-copy { width: 100%; flex: 0 1 auto; } }
+
 </style>

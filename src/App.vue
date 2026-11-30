@@ -1,7 +1,7 @@
 <template>
-    <Navbar v-if="!['About', 'Contact', 'Cascroty'].includes($route.name)" />
+    <Navbar v-if="!['About', 'Contact'].includes($route.name)" />
     <router-view />
-    <Footer v-if="$route.name !== 'Cascroty'" />
+    <Footer />
 </template>
 
 <script>

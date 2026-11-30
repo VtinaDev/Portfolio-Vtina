@@ -1,5 +1,5 @@
 <template>
-  <figure class="hero-mascot" :class="{ 'hero-mascot--tech-only': techOnly, 'hero-mascot--static': !animated, [`hero-mascot--pose-${pose}`]: pose }" :style="mascotStyle" :aria-label="techOnly ? 'Carrusel de tecnologías de VTina Dev' : 'Mascota de VTina Dev saludando'" @pointerenter="animated && triggerWave()">
+  <figure class="hero-mascot" :class="{ 'hero-mascot--tech-only': techOnly, 'hero-mascot--static': !animated, [`hero-mascot--pose-${pose}`]: pose }" :style="mascotStyle" :aria-label="techOnly ? 'Carrusel de tecnologías de Tina' : 'Mascota de Tina saludando'" @pointerenter="animated && triggerWave()">
     <div v-if="!techOnly" class="hero-mascot__float" :class="{ 'is-waving': isWaving }">
       <img class="hero-mascot__layer hero-mascot__body" :src="body" alt="">
       <img class="hero-mascot__layer hero-mascot__left-arm hero-mascot__left-arm--raised" :src="leftArm" alt="">
@@ -10,7 +10,7 @@
       <img class="hero-mascot__layer hero-mascot__smile hero-mascot__smile--soft" :src="smile" alt="">
       <img class="hero-mascot__layer hero-mascot__smile hero-mascot__smile--laugh" :src="laugh" alt="">
     </div>
-    <div v-if="showTechnologies" class="hero-mascot__tech-rail" aria-label="Tecnologías y herramientas de VTina Dev">
+    <div v-if="showTechnologies" class="hero-mascot__tech-rail" aria-label="Tecnologías y herramientas de Tina">
       <span v-for="technology in technologies" :key="technology.label" class="hero-mascot__tech-screen" :class="`hero-mascot__tech-screen--${technology.className}`">
         <img v-if="technology.icon" :src="technology.icon" alt="" aria-hidden="true">
         <b v-else aria-hidden="true">{{ technology.mark }}</b>
